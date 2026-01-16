@@ -10,7 +10,7 @@ def calculate_total_revenue(df):
 
 def get_top_products(df, n=3):
     """Returns top N products by total revenue."""
-    return df.groupby('product')['total_revenue'].sum().nlargest(n)
+    return df.groupby('product')['revenue'].sum().nlargest(n)
 
 def add_revenue(df):
     """Adds 'revenue' column: units * price."""
